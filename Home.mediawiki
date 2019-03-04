@@ -1,0 +1,10 @@
+'''SKY problem with Shinta Mani Hotel UI'''
+
+* It was a problem at Shinta Mani hotel with SKY box, the box was running AKP old version 4.x.x. 
+* For SKY running old APK version lower than 5.2.5, it will display with “Universal UI”. So we need to upgrade the box to apk. V5.2.5.
+* Currently, by default the SKY box been setting to auto upgrade apk low version (lower than v5.2.5) on CMS. So, we need to change on CMS for this SKY box to get auto upgrade with a new version 5.2.5 to fix this problem:
+# Login CMS and go to “EPG”
+# Select “Terminal Management” -> Terminal upgrade management -> Directional upgrade
+# Select apk version which SKY is running (the old one which display “universal UI”) then “Edit”
+# Complete the edit fill as below picture
+
